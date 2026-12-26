@@ -1,0 +1,5 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+.btn { @apply inline-flex items-center gap-1 rounded border border-slate-400 bg-white px-3 py-1.5 text-sm font-medium hover:bg-slate-100 disabled:opacity-50; }
+.input { @apply w-full rounded border border-slate-300 px-2 py-1 text-sm; }
